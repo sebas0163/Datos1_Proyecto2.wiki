@@ -2,3 +2,13 @@ Text Finder es una aplicación que se encarga de la búsqueda de palabras o fras
 
 La aplicación debe de permitir ordenar el documento por nombre, fecha y tamaño todo esto usando Quick Sort, Bubble Sort y Radix Sort respectivamente. Text Finder también debe de permitir modificar los archivos cargados y también eliminarlos de la aplicación. Las búsquedas deben de implementarse mediante el apoyo de un árbol en donde se alojan las palabras del documento.
 
+La búsqueda de la frase debe de realizarse de dos formas:
+
+### Búsqueda Total de la Frase
+Busca en el documento las apariciones de toda la frase, es decir que cada palabra se encuentre seguida por la que esta adelante en la barra de búsqueda.
+
+### Búsqueda por palabra
+Toma la frase y la descompone en palabras, para posterior buscar cada aparición de todas las palabras de la frase en el o los documentos.
+
+Finalmente la aplicación debe de permitir al usuario abrir el documento y señalar las apariciones de la palabra en él. 
+
