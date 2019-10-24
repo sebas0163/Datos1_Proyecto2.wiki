@@ -1,0 +1,1 @@
+En esta sección se presentará a continuación una breve descripción de los algoritmos que se consideran fundamentales para la ejecución de la aplicación.
