@@ -31,3 +31,13 @@ Para la descomposición del texto en palabras se hace uso del BufferdReader el c
 En el momento de cargar una carpeta esta es copiada vacía en la biblioteca de la aplicación. Por consiguiente a eso se toma todos los archivos dependientes de ella.
 
 Si se detecta que el archivo dependiente es txt, pdf o docx, son enviados a sus respectivos métodos de indización, con la excepción de que lar ruta donde se copiarán ya no es la biblioteca, sino la copia de la carpeta seleccionada. Por otro lado si se detecta que la carpeta posee otra carpeta, se hace una llamada recursiva al mismo algoritmo, solo que ahora con la ruta de la carpeta padre.
+
+## Interacción con la Biblioteca
+Esta parte de los algoritmos se divide en dos partes muy importantes, la lógica que permite eliminar el documento y la lógica que permite modificar el documento.
+
+### Eliminar Documento
+La interfaz nos da la posibilidad de obtener un menú con los documentos que se desean eliminar (MenuItem). La lógica funciona de la siguiente manera. Al seleccionar el documento que se desea eliminar (es decir el item correspondiente a este) este es usado para buscar en que documento (instancia) se encuentra, esto para identificar que documento se va a eliminar.
+
+Una vez con el documento se toma sus datos para ser eliminados de cualquier otro dato del que dependa (resultados, TreeView...). Una vez que pasa esto se procede a eliminarlo de la biblioteca y se borra la instancia del documento.
+
+### Modificar un Documento
