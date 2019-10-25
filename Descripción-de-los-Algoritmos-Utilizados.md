@@ -9,3 +9,18 @@ La carga de archivos .docx consiste en varios pasos, cabe resaltar que para la e
 Una vez el archivo esté cargado se crea una copia de este en formato .txt, la cual será agregada a la biblioteca de la aplicación. Por medio de la clase XWPFWordExtractor de la librería se extrae el contenido del documento .docx y se envia a un método encargado de transcribirlo al documento en formato txt.
 
 Por otra parte con el mismo texto tomado del archivo original, se envía a un método que se encarga de tomar ese texto y descomponerlo en palabras y cada una de ellas es agregada a una lista temporal. Con la lista de palabras esta es enviada al método encargado de calcular el árbol que va a contener todas las palabras del documento. Para el cálculo del árbol se toma en cuenta que si en la lista de palabra se encuentra una que ya está en uno de los nodos del árbol, se procede a agregarla a una lista de  ocurrencias que posee dicho nodo. 
+
+
+Finalmente, posterior del cálculo del árbol, se crea una instancia de la clase documento la que tendrá en ella todos los datos necesarios del árbol(nombre, tamaño, fecha, árbol,ruta...) y esta es guardada en una lista de documento que contiene la biblioteca.
+
+### Cargar Documentos Pdf
+Este algoritmo es muy similar al anterior, pero con la diferencia que al ser un archivo en formato pdf el que está siendo cargado, es necesario el uso de otra librería externa para poder manejarlo de la mejor manera. En este caso se optó por el uso de la librería Apache pdfbox.
+
+Se inicia la carga de la misma forma que con los docx, solo que aquí se toma el texto usando la clase PDFTextStripper. De la misma manera el archivo se toma y se crea una copia en la cual se traslada el texto original.
+
+El texto es separado en palabras y cada una es añadida al árbol. Finalmente todos estos datos son agregados a la instancia de la clase documento y guardado en la biblioteca.
+
+### Carga de Documentos Txt
+Con lo que respecta a la carga de archivos txt, no es necesario el uso de librerías externas, esto por que Java posee una encargada de leer estos archivos. Para este archivo solo es necesario tomarlo y copiarlo en la biblioteca de la aplicación.
+
+Para la descomposición del texto en palabras se hace uso del BufferdReader el cual toma cada linea del texto, esta es enviada posteriormente al método que separa la linea en palabras y así con cada linea. Finalmente se procede con lo descrito en los demás algoritmos.
