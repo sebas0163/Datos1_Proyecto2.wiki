@@ -10,5 +10,10 @@ Busca en el documento las apariciones de toda la frase, es decir que cada palabr
 ### Búsqueda por palabra
 Toma la frase y la descompone en palabras, para posterior buscar cada aparición de todas las palabras de la frase en el o los documentos.
 
+### Manejo de la Biblioteca
+Text Finder maneja su propia biblioteca en donde se pueden agregar los archivos con los formatos especificados anteriormente y carpetas. Una vez un archivo es agregado, este es indizado y de el se extraen todas sus palabras.
+
+La biblioteca puede ser editada, ya que permite la eliminación y la edición de los archivos ya agregados.
+
 Finalmente la aplicación debe de permitir al usuario abrir el documento y señalar las apariciones de la palabra en él. 
 
