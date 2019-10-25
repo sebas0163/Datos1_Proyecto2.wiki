@@ -24,3 +24,10 @@ El texto es separado en palabras y cada una es añadida al árbol. Finalmente to
 Con lo que respecta a la carga de archivos txt, no es necesario el uso de librerías externas, esto por que Java posee una encargada de leer estos archivos. Para este archivo solo es necesario tomarlo y copiarlo en la biblioteca de la aplicación.
 
 Para la descomposición del texto en palabras se hace uso del BufferdReader el cual toma cada linea del texto, esta es enviada posteriormente al método que separa la linea en palabras y así con cada linea. Finalmente se procede con lo descrito en los demás algoritmos.
+
+* Es necesario hacer énfasis en que la creación de cada documento en una versión en txt, es solo para uso de la visualización en interfaz.
+
+### Cargar una Carpeta
+En el momento de cargar una carpeta esta es copiada vacía en la biblioteca de la aplicación. Por consiguiente a eso se toma todos los archivos dependientes de ella.
+
+Si se detecta que el archivo dependiente es txt, pdf o docx, son enviados a sus respectivos métodos de indización, con la excepción de que lar ruta donde se copiarán ya no es la biblioteca, sino la copia de la carpeta seleccionada. Por otro lado si se detecta que la carpeta posee otra carpeta, se hace una llamada recursiva al mismo algoritmo, solo que ahora con la ruta de la carpeta padre.
