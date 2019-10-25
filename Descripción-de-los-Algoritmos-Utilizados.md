@@ -44,3 +44,14 @@ Una vez con el documento se toma sus datos para ser eliminados de cualquier otro
 Del mismo modo que con el eliminar la interfaz provee una lista de los documentos que se pueden modificar y estos items también son utilizados para identificar con qué instancia se desea trabajar. Una vez que se tiene el documento, de este es tomado el url del documento txt, con eso se despliega una nueva interfaz que posee un text field con un texto predeterminado (texto que fue tomado del documento).
 
 En esa interfaz se puede hacer las modificaciones que se desee en el texto del documento. Cuando ya se deja de trabajar en él, se presiona el botón guardar lo que desencadena una serie de acciones. En primera instancia toma el documento y borra todo su contenido, posterior toma lo que se encuentre en el text Field y lo transcribe al documento, para después hacer un recálculo del árbol de dicho documento. 
+
+## Búsquedas
+La lógica para las búsqueda se divide en dos, la búsqueda por palabra y la otra es por frase.
+
+### Búsqueda por Palabra 
+Este algoritmo comienza tomado la palabra que se desea buscar y posicionandola en una variable. En segunda instancia toma la lista de documentos y por cada documento toma su árbol.
+
+Cuando ya se tiene el árbol, lo que se hace es consultar si la palabra se encuentra en el árbol, si este es el caso, se buscar la palabra que va a retornar la instancia de la palabra y la lista de ocurrencias. Todos estos datos son enviados a un método que se va a encargar de tomar todos los datos y mostrarlos en interfaz, por cada ocurrencia de esta palabra.
+
+### Búsqueda por Frase
+// Erick
