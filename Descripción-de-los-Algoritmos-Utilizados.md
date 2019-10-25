@@ -57,9 +57,12 @@ Cuando ya se tiene el árbol, lo que se hace es consultar si la palabra se encue
 // Erick
 
 ## Ordenamiento 
-### RadixSort Se realizó el algoritmo de ordenamiento radixSort el cual se modificó para que trabajara con una lista de Documentos y el parametro de ordenamiento es el nombre y para poder ordenarla se aplica el algoritmo strtoint el cual toma el nombre y lo transforma a un numero que se puede comparar
-### BubbleSort Se realizo  un bubble sort que se modificó para que trabajara con una lista de Documentos y el parametro de ordenamiento es la y para poder ordenarla se aplica el algoritmo strtoint el cual toma la fecha para tranformarla en un numero que se puede comparar
-### QuickSort Se realizó el algoritmo de ordenamiento quickSort el cual se modificó para que trabajara con una lista de Documentos el cual ordena la lista de docuemtos según su tamaño.
+### RadixSort 
+Se realizó el algoritmo de ordenamiento radixSort el cual se modificó para que trabajara con una lista de Documentos y el parametro de ordenamiento es el nombre y para poder ordenarla se aplica el algoritmo strtoint el cual toma el nombre y lo transforma a un numero que se puede comparar
+### BubbleSort 
+Se realizo  un bubble sort que se modificó para que trabajara con una lista de Documentos y el parametro de ordenamiento es la y para poder ordenarla se aplica el algoritmo strtoint el cual toma la fecha para tranformarla en un numero que se puede comparar
+### QuickSort 
+Se realizó el algoritmo de ordenamiento quickSort el cual se modificó para que trabajara con una lista de Documentos el cual ordena la lista de docuemtos según su tamaño.
 
 ## String to Int
 Es un algoritmo que toma un string y va recorriendo los caracteres de este para tomar su valor en asccii, convierte este numero a un string y lo concatena hasta tener un string con solo numeros el cual luego se castea a un integer para poder tener el valor que represente ese string
