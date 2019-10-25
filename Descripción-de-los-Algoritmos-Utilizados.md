@@ -41,3 +41,6 @@ La interfaz nos da la posibilidad de obtener un menú con los documentos que se 
 Una vez con el documento se toma sus datos para ser eliminados de cualquier otro dato del que dependa (resultados, TreeView...). Una vez que pasa esto se procede a eliminarlo de la biblioteca y se borra la instancia del documento.
 
 ### Modificar un Documento
+Del mismo modo que con el eliminar la interfaz provee una lista de los documentos que se pueden modificar y estos items también son utilizados para identificar con qué instancia se desea trabajar. Una vez que se tiene el documento, de este es tomado el url del documento txt, con eso se despliega una nueva interfaz que posee un text field con un texto predeterminado (texto que fue tomado del documento).
+
+En esa interfaz se puede hacer las modificaciones que se desee en el texto del documento. Cuando ya se deja de trabajar en él, se presiona el botón guardar lo que desencadena una serie de acciones. En primera instancia toma el documento y borra todo su contenido, posterior toma lo que se encuentre en el text Field y lo transcribe al documento, para después hacer un recálculo del árbol de dicho documento. 
