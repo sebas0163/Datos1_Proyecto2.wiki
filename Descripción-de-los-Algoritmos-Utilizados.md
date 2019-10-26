@@ -54,7 +54,8 @@ Este algoritmo comienza tomado la palabra que se desea buscar y posicionandola e
 Cuando ya se tiene el árbol, lo que se hace es consultar si la palabra se encuentra en el árbol, si este es el caso, se buscar la palabra que va a retornar la instancia de la palabra y la lista de ocurrencias. Todos estos datos son enviados a un método que se va a encargar de tomar todos los datos y mostrarlos en interfaz, por cada ocurrencia de esta palabra.
 
 ### Búsqueda por Frase
-// Erick
+El algoritmo recorre cada uno de los documentos almacenados en la biblioteca y revisa si la primer palabra y la ultima están contenidas en el árbol que posee documento si la encuentra significa que la frase está en el documento por lo tanto procede a subrayarla.
+También se realiza una búsqueda de cada una de las palabras que contiene la frase, revisando si están en el árbol del documento y en el caso que aparezcan subrayarla cuantas veces sea necesario
 
 ## Ordenamiento 
 ### RadixSort 
