@@ -1,0 +1,11 @@
+# Árbol Binario de Búsqueda 
+Para este proyecto se creó un Árbol Binario de Búsqueda debido a que se requiere poder almacenar y buscar las palabras que contiene cada documento. Se utiliza un árbol Binario de Búsqueda debido a que se requiere buscar una palabra o frase en el documento y esta es una manera más eficiente de hacerlo que con listas enlazadas.
+Este árbol debió ser modificado para que pudiera almacenar objetos de tipo "Palabra" en vez de números, sin embargo para poder utilizar la ventaja de este árbol la cual es otorgada por la manera en que guarda los datos, se utiliza un algoritmo que le asigna un valor a cada palabra para poder saber si estas es mayor o menor a la palabra que se encuentra contenida en los nodos del árbol. Gracias a esto el árbol puede acomodarse para la búsqueda y almacenamiento pero conteniendo palabras 
+## El árbol se utiliza en diferentes partes del programa
+* Primordial mente se utiliza para el almacenamiento de las palabras que contiene cada documento 
+* El árbol es utilizado para realizar búsquedas por frase o por palabras dentro de los documentos
+* También se utiliza para conocer la cantidad de veces que una palabra esta contenida en el documento debido a que sus nodos contiene un contador con el cual se obtiene la cantidad de apariciones de la palabra que se almacena 
+# Lista Enlazada
+Para la realización de este proyecto se utilizó una lista enlazada con doble apuntador al final con el fin de almacenar datos necesarios para el funcionamiento de la aplicación. Se decidió utilizar esta estructura debido a que la cantidad de datos no está definida y ya que la lista se puede ampliar conforme se le agregan datos se decidió que era la mejor opción para el proyecto.
+## La lista está presente en distintas partes del programa por ejemplo
+* En los distintos algoritmos de ordenamientos: gracias a esta estructura de datos se lograron adaptar estos algoritmos para poder recibir una cantidad variable de documentos. Esta es usada tanto en la lista de entrada que se desea ordenar como en la nueva lista que sera la que se va a retornar. En especifico se utiliza en el "RadixSort" para poder crear la lista con la cual se realiza el ordenamiento de la lista 
